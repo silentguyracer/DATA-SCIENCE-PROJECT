@@ -1,0 +1,17 @@
+# Ignore the massive dataset to prevent GitHub push errors (>100MB)
+Dataset_UCM_FibIoT2024/
+
+# Ignore the trained models/scalers (can be large)
+*.joblib
+
+# Ignore python caches
+__pycache__/
+*.pyc
+
+# Ignore node_modules for the web dashboard
+ddos-showcase/node_modules/
+ddos-showcase/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
