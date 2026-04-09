@@ -3,6 +3,6 @@ Here is a highly condensed version that fits perfectly under **300 characters**:
 
 CONTRIBUTERS LIST :
 
-Sahil Kumar 24BSA10001
-Mohammad Arsh Faiz 24BSA10008
+Sahil Kumar 24BSA10001 ,
+Mohammad Arsh Faiz 24BSA10008 ,
 Priyanka singh 24BEY10117
